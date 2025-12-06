@@ -1,0 +1,45 @@
+'use client';
+import { useState } from 'react';
+
+export default function Home() {
+  return (
+    <main className="relative w-full">
+      {/* Hero Section */}
+      <section className="hero bg-gradient-to-b from-blue-500 to-blue-700 text-white text-center py-20">
+        <h1>Your Trusted Laptop Store</h1>
+        <p>Explore the best laptops for all your needs</p>
+        <button className="mt-5">Shop Now</button>
+      </section>
+
+      {/* Features Section */}
+      <section className="features py-20 text-center">
+        <h2>Why Choose Us?</h2>
+        <p>We provide premium laptops with unmatched customer service.</p>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+          <div className="feature-card">
+            <h3>Wide Range</h3>
+            <p>From gaming to business laptops, we have it all!</p>
+          </div>
+          <div className="feature-card">
+            <h3>Affordable Prices</h3>
+            <p>Competitive prices on all laptops.</p>
+          </div>
+          <div className="feature-card">
+            <h3>Fast Delivery</h3>
+            <p>Get your laptop delivered within days.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="testimonials bg-gray-50 py-20">
+        <h2>What Our Customers Say</h2>
+        <div className="swiper-container">
+          <div className="swiper-wrapper">
+            {/* Add Swiperjs slides here */}
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}

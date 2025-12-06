@@ -1,0 +1,20 @@
+{
+  "name": "laptop-store",
+  "version": "1.0.0",
+  "description": "An advanced, fully responsive Next.js 14 website for selling laptops.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": ["laptops", "ecommerce", "responsive", "nextjs"],
+  "author": "Elite Developer",
+  "license": "MIT",
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.0.0",
+    "react-dom": "18.0.0",
+    "swiper": "^10.4.1"
+  }
+}
